@@ -1,0 +1,44 @@
+.magnato {
+    height: 10rem;
+    width: 10rem;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;  
+   
+ 
+  background-image: url("https://res.cloudinary.com/dswa5docr/image/upload/v1758475745/0c68d5f0-8143-4f80-bcba-b589673c9829.pnghttps://res.cloudinary.com/dswa5docr/image/upload/v1758475816/ff450b00-59ae-4e62-822f-eb5ba0669820.png");
+  background-size: cover;   /* make image cover whole circle */
+  background-position: center;
+  background-repeat: no-repeat;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+
+  
+    /* background: radial-gradient(circle at 30% 30%, #4b3b40, #1e181a); sphere shading */
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4); /* floating sphere shadow */
+    transform-style: preserve-3d;
+    perspective: 600px;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #ffffff;
+    color: rgb(5, 5, 5);
+}
+.debugger {
+    margin-top: 20px;
+    font-family: monospace;
+    font-size: 14px;
+}
